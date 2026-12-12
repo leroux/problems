@@ -1,0 +1,2 @@
+;; Puzzle scripts: every defn is "unused" from clojure-lsp's point of view.
+{:linters {:clojure-lsp/unused-public-var {:level :off}}}
